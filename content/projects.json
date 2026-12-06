@@ -1,0 +1,608 @@
+{
+  "items": [
+    {
+      "id": "relief",
+      "title": {
+        "ar": "الاستجابة للطوارئ والإغاثة",
+        "en": "Emergency response & relief"
+      },
+      "summary": {
+        "ar": "توزيع المساعدات الغذائية والأساسية على الأسر الأكثر حاجة في أوقات الأزمات.",
+        "en": "Food and essential aid delivered to the families who need it most in times of crisis."
+      },
+      "body": {
+        "ar": "خلال الأزمات والنزوح، تحرّك فريق عضد ومتطوعوه بسرعة لتوزيع الحصص الغذائية والوجبات الساخنة والمستلزمات الأساسية على الأسر في بعلبك والمخيمات. نعمل مع شركائنا المحليين والدوليين لنصل إلى من هم في أمسّ الحاجة، بكرامة واحترام.",
+        "en": "During crises and displacement, the A'DAD team and volunteers moved quickly to deliver food parcels, hot meals and essential supplies to families in Baalbek and the camps. We work with local and international partners to reach those in greatest need, with dignity and respect."
+      },
+      "cover": "media/projects/relief/10.webp",
+      "media": [
+        {
+          "src": "media/projects/relief/5.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/relief/7.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/relief/10.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/relief/71.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/relief/80.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/relief/84.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/relief/93.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/relief/94.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/relief/A8.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/A11.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/A14.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/A15.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/A17.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/A21.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/A22.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/AAKW3229.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/ATTW4329.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/CTQN9746.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/DQNC5638.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/EXTY9685.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/FVPM3669.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/GZWL7667.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/relief/HSXA3770.MP4",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "id": "children",
+      "title": {
+        "ar": "نشاطات الأطفال والمخيمات الصيفية",
+        "en": "Children's activities & summer camps"
+      },
+      "summary": {
+        "ar": "مخيمات صيفية وأنشطة تعليمية وترفيهية تمنح الأطفال مساحة آمنة للتعلّم واللعب.",
+        "en": "Summer camps and learning and fun activities that give children a safe space to learn and play."
+      },
+      "body": {
+        "ar": "ننظّم كل صيف مخيمات وأنشطة للأطفال تجمع بين الرسم والألعاب والرياضة والتعلّم، يشرف عليها متطوعون مدرَّبون. هدفنا أن يجد كل طفل مكاناً آمناً يعبّر فيه عن نفسه ويبني صداقات وثقة بنفسه.",
+        "en": "Every summer we run camps and activities that mix art, games, sport and learning, led by trained volunteers. Our goal is for every child to find a safe place to express themselves and build friendships and confidence."
+      },
+      "cover": "media/projects/children/IMG_20250730_112435_640.webp",
+      "media": [
+        {
+          "src": "media/projects/children/IMG_20250721_103218_211.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/children/IMG_20250724_114649_508.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/children/IMG_20250724_114700_777.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/children/IMG_20250724_114709_089.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/children/IMG_20250729_105832_426.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/children/IMG_20250729_114640_136.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/children/IMG_20250730_112435_640.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/children/IMG_20250731_111040_656.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/children/A27.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/A30.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/A34.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/AUIQ2829.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/BIUQ7678.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/CRMC9205.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/HKGP2252.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/IBPL6593.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/IJBX4483.MP4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/WhatsApp-Video-2026-09-22-at-8.53.04-AM.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/WhatsApp-Video-2026-09-22-at-8.54.20-AM.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/WhatsApp-Video-2026-09-22-at-8.54.50-AM.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/WhatsApp-Video-2026-09-22-at-9.01.54-AM.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/WhatsApp-Video-2026-09-22-at-9.02.50-AM.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/children/WhatsApp-Video-2026-09-22-at-9.03.14-AM.mp4",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "id": "women",
+      "title": {
+        "ar": "برامج دعم المرأة والصحة النفسية",
+        "en": "Women's support & mental health"
+      },
+      "summary": {
+        "ar": "جلسات دعم نفسي وتوعية تساعد النساء على مواجهة الضغوط وبناء القدرات.",
+        "en": "Psychosocial support and awareness sessions that help women cope with stress and build skills."
+      },
+      "body": {
+        "ar": "نقدّم للنساء جلسات دعم نفسي-اجتماعي وورش توعية صحية ومساحات آمنة للحوار، بالتعاون مع مختصين وشركاء. نؤمن بأن تمكين المرأة هو تمكين للأسرة والمجتمع كله.",
+        "en": "We offer women psychosocial support sessions, health awareness workshops and safe spaces for dialogue, together with specialists and partners. We believe that empowering women empowers the whole family and community."
+      },
+      "cover": "media/projects/women/1.webp",
+      "media": [
+        {
+          "src": "media/projects/women/1.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/women/2.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/women/3.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/women/13.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/women/29.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/women/42.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/women/45.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/women/A7.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/women/A25.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/women/A26.mp4",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "id": "vocational",
+      "title": {
+        "ar": "الدورات والتدريبات المهنية",
+        "en": "Vocational courses & training"
+      },
+      "summary": {
+        "ar": "دورات مهنية ومهارات حياتية تفتح للشباب أبواب العمل والاستقلالية.",
+        "en": "Vocational and life-skills courses that open doors to work and independence for young people."
+      },
+      "body": {
+        "ar": "من دورات الحاسوب واللغات إلى المهارات المهنية والحياتية، نوفّر تدريبات عملية يقودها مدرّبون متخصصون، لتمكين الشباب والنساء من دخول سوق العمل بثقة.",
+        "en": "From computer and language courses to vocational and life skills, we provide hands-on training led by specialist trainers, so young people and women can enter the job market with confidence."
+      },
+      "cover": "media/projects/vocational/IMG_20250708_122556_090.webp",
+      "media": [
+        {
+          "src": "media/projects/vocational/9.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/vocational/IMG_20250708_122459_352.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/vocational/IMG_20250708_122507_484.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/vocational/IMG_20250708_122522_313.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/vocational/IMG_20250708_122556_090.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/vocational/IMG_20250709_115916_580.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/vocational/IMG_20250709_115945_489.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/vocational/IMG_20250723_115558_791.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": {
+        "ar": "برامج المشاركة المجتمعية",
+        "en": "Community engagement programs"
+      },
+      "summary": {
+        "ar": "مبادرات تجمع أبناء المجتمع للعمل معاً من أجل حيّ أفضل.",
+        "en": "Initiatives that bring people together to work for a better neighbourhood."
+      },
+      "body": {
+        "ar": "ننظّم لقاءات ومبادرات مجتمعية بالشراكة مع البلديات والجمعيات المحلية، تعزّز روح التعاون والمسؤولية بين أبناء المنطقة.",
+        "en": "We organise community meetings and initiatives together with municipalities and local associations, strengthening cooperation and shared responsibility in the area."
+      },
+      "cover": "media/projects/community/11.webp",
+      "media": [
+        {
+          "src": "media/projects/community/001.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/community/01.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/community/11.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/community/36.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/community/WhatsApp-Image-2026-09-22-at-8.53.06-PM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/community/WhatsApp-Image-2026-09-22-at-8.53.10-PM-1.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/community/WhatsApp-Image-2026-09-22-at-8.53.13-PM-1.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "volunteers",
+      "title": {
+        "ar": "برامج تأهيل وتدريب المتطوعين",
+        "en": "Volunteer training programs"
+      },
+      "summary": {
+        "ar": "تدريب المتطوعين على العمل الإنساني والإسعافات الأولية والعمل مع الأطفال.",
+        "en": "Training volunteers in humanitarian work, first aid and working with children."
+      },
+      "body": {
+        "ar": "المتطوعون هم قلب عضد. نؤهّلهم عبر تدريبات في العمل الإنساني والإسعافات الأولية والتواصل والعمل مع الأطفال، ليكونوا جاهزين لخدمة مجتمعهم.",
+        "en": "Volunteers are the heart of A'DAD. We train them in humanitarian work, first aid, communication and working with children, so they are ready to serve their community."
+      },
+      "cover": "media/projects/volunteers/WhatsApp-Image-2026-09-14-at-8.26.08-AM.webp",
+      "media": [
+        {
+          "src": "media/projects/volunteers/WhatsApp-Image-2026-09-14-at-8.25.56-AM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/volunteers/WhatsApp-Image-2026-09-14-at-8.25.57-AM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/volunteers/WhatsApp-Image-2026-09-14-at-8.26.01-AM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/volunteers/WhatsApp-Image-2026-09-14-at-8.26.08-AM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/volunteers/WhatsApp-Image-2026-09-14-at-8.26.10-AM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/volunteers/A2.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/volunteers/WhatsApp-Video-2026-09-14-at-8.16.16-AM.mp4",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "ar": "فعاليات التراث الفلسطيني",
+        "en": "Palestinian heritage events"
+      },
+      "summary": {
+        "ar": "فعاليات تحيي التراث والهوية الفلسطينية عبر الفن والتطريز والدبكة.",
+        "en": "Events that celebrate Palestinian heritage and identity through art, embroidery and dabke."
+      },
+      "body": {
+        "ar": "نحتفي بالتراث الفلسطيني من خلال المعارض والعروض الفنية والأنشطة التي تنقل الهوية والذاكرة إلى الأجيال الجديدة.",
+        "en": "We celebrate Palestinian heritage through exhibitions, performances and activities that pass identity and memory on to new generations."
+      },
+      "cover": "media/projects/heritage/77.webp",
+      "media": [
+        {
+          "src": "media/projects/heritage/19.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/heritage/54.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/heritage/55.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/heritage/56.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/heritage/58.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/heritage/64.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/heritage/65.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/heritage/77.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "students-honor",
+      "title": {
+        "ar": "تكريم الطلاب الفلسطينيين",
+        "en": "Honoring Palestinian students"
+      },
+      "summary": {
+        "ar": "احتفالات تكرّم الطلاب المتفوقين وتشجّعهم على مواصلة النجاح.",
+        "en": "Ceremonies that honour outstanding students and encourage them to keep succeeding."
+      },
+      "body": {
+        "ar": "نكرّم كل عام الطلاب المتفوقين في الشهادات الرسمية، احتفاءً بجهودهم وجهود عائلاتهم، وتشجيعاً لهم على متابعة طريق العلم.",
+        "en": "Every year we honour students who excel in the official exams, celebrating their effort and their families' support, and encouraging them to keep learning."
+      },
+      "cover": "media/projects/students-honor/WhatsApp-Image-2026-10-22-at-12.38.10-AM.webp",
+      "media": [
+        {
+          "src": "media/projects/students-honor/22.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/students-honor/WhatsApp-Image-2026-10-22-at-12.38.10-AM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/students-honor/WhatsApp-Image-2026-10-22-at-12.38.11-AM-1.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/students-honor/WhatsApp-Image-2026-10-22-at-12.38.15-AM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/students-honor/WhatsApp-Image-2026-10-22-at-12.38.17-AM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/students-honor/A5.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/students-honor/A6.mp4",
+          "type": "video"
+        },
+        {
+          "src": "media/projects/students-honor/AZKY9517.MP4",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": {
+        "ar": "الأنشطة الترفيهية للفريق",
+        "en": "Team recreational activities"
+      },
+      "summary": {
+        "ar": "رحلات وأنشطة تقوّي روح الفريق بين متطوعي عضد.",
+        "en": "Trips and activities that build team spirit among A'DAD volunteers."
+      },
+      "body": {
+        "ar": "لأن الفريق المتماسك يعطي أكثر، ننظّم لمتطوعينا رحلات وأنشطة ترفيهية تقوّي العلاقات وتجدّد الطاقة.",
+        "en": "Because a close team gives more, we organise trips and recreational activities for our volunteers that strengthen bonds and renew energy."
+      },
+      "cover": "media/projects/team/WhatsApp-Image-2026-09-22-at-8.53.20-PM.webp",
+      "media": [
+        {
+          "src": "media/projects/team/WhatsApp-Image-2026-09-22-at-8.53.19-PM-1.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/team/WhatsApp-Image-2026-09-22-at-8.53.20-PM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/team/WhatsApp-Image-2026-09-22-at-8.53.21-PM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/team/WhatsApp-Image-2026-09-22-at-8.53.23-PM-1.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/team/WhatsApp-Image-2026-09-22-at-8.53.23-PM-2.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/team/WhatsApp-Image-2026-09-22-at-8.53.24-PM.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/team/ILDN2007.MP4",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": {
+        "ar": "مشاريع متنوعة",
+        "en": "Other projects"
+      },
+      "summary": {
+        "ar": "مبادرات ومشاريع متنوعة تلبّي احتياجات المجتمع.",
+        "en": "Various initiatives and projects that meet community needs."
+      },
+      "body": {
+        "ar": "مجموعة من المبادرات والمشاريع التي نفّذتها الجمعية استجابةً لاحتياجات مختلفة في المجتمع.",
+        "en": "A collection of initiatives and projects the association has carried out in response to different community needs."
+      },
+      "cover": "media/projects/other/27.webp",
+      "media": [
+        {
+          "src": "media/projects/other/01.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/other/7.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/other/27.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/other/28.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/projects/other/32.webp",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

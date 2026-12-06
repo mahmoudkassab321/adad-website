@@ -1,0 +1,521 @@
+{
+  "items": [
+    {
+      "id": "undp",
+      "name": {
+        "ar": "برنامج الأمم المتحدة الإنمائي",
+        "en": "UNDP"
+      },
+      "type": "intl",
+      "logo": "media/partners/logos/undp.webp",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/undp/9.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "unicef",
+      "name": {
+        "ar": "اليونيسف",
+        "en": "UNICEF"
+      },
+      "type": "intl",
+      "logo": "media/partners/logos/unicef.svg",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/unicef/10.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/unicef/14.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "drc",
+      "name": {
+        "ar": "المجلس الدنماركي للاجئين",
+        "en": "Danish Refugee Council (DRC)"
+      },
+      "type": "intl",
+      "logo": "media/partners/logos/drc.webp",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/drc/7.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/drc/9.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/drc/10.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/drc/13.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "anera",
+      "name": {
+        "ar": "أنيرا",
+        "en": "ANERA"
+      },
+      "type": "intl",
+      "logo": "media/partners/logos/anera.png",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/anera/01.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/anera/03.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "baalbek-municipality",
+      "name": {
+        "ar": "بلدية بعلبك",
+        "en": "Baalbek Municipality"
+      },
+      "type": "local",
+      "logo": "media/partners/logos/baalbek-municipality.webp",
+      "logoBg": "",
+      "logoFill": false,
+      "media": []
+    },
+    {
+      "id": "baalbek-union",
+      "name": {
+        "ar": "اتحاد بلديات بعلبك",
+        "en": "Baalbek Municipalities Union"
+      },
+      "type": "local",
+      "logo": "media/partners/logos/baalbek-union.webp",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/baalbek-union/01.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/baalbek-union/11.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/baalbek-union/36.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/baalbek-union/52.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/baalbek-union/64.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/baalbek-union/67.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "dar-fatwa",
+      "name": {
+        "ar": "دار الفتوى",
+        "en": "Dar El Fatwa"
+      },
+      "type": "local",
+      "logo": "media/partners/logos/dar-fatwa.png",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/dar-fatwa/52.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/dar-fatwa/53.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "lrc",
+      "name": {
+        "ar": "الصليب الأحمر اللبناني",
+        "en": "Lebanese Red Cross"
+      },
+      "type": "ngo",
+      "logo": "media/partners/logos/lrc.svg",
+      "logoBg": "",
+      "logoFill": true,
+      "media": [
+        {
+          "src": "media/partners/lrc/3.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/lrc/5.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "nawa",
+      "name": {
+        "ar": "نوى الخيرية",
+        "en": "Nawa Charity"
+      },
+      "type": "ngo",
+      "logo": "media/partners/logos/nawa.webp",
+      "logoBg": "#861534",
+      "logoFill": true,
+      "media": [
+        {
+          "src": "media/partners/nawa/42.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/nawa/44.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/nawa/45.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "nabad",
+      "name": {
+        "ar": "نبض للتنمية",
+        "en": "Nabad for Development"
+      },
+      "type": "ngo",
+      "logo": "media/partners/logos/nabad.webp",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/nabad/8.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/nabad/11.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/nabad/12.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/nabad/13.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "abaad",
+      "name": {
+        "ar": "أبعاد",
+        "en": "ABAAD"
+      },
+      "type": "ngo",
+      "logo": "media/partners/logos/abaad.svg",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/abaad/6.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/abaad/7.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/abaad/26.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/abaad/29.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "rdfl",
+      "name": {
+        "ar": "تجمّع النساء الديمقراطي اللبناني",
+        "en": "RDFL"
+      },
+      "type": "ngo",
+      "logo": "media/partners/logos/rdfl.png",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/rdfl/6.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/rdfl/9.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "embrace",
+      "name": {
+        "ar": "إمبريس",
+        "en": "Embrace"
+      },
+      "type": "ngo",
+      "logo": "media/partners/logos/embrace.svg",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/embrace/33.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "basma",
+      "name": {
+        "ar": "جمعية بسمة",
+        "en": "Basma"
+      },
+      "type": "ngo",
+      "logo": "",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/basma/2.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "sessa",
+      "name": {
+        "ar": "سيسا",
+        "en": "Sessa"
+      },
+      "type": "ngo",
+      "logo": "media/partners/logos/sessa.png",
+      "logoBg": "#E2F5EA",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/sessa/4.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/sessa/6.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/sessa/7.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/sessa/8.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "bakon",
+      "name": {
+        "ar": "بيكون",
+        "en": "Bakon"
+      },
+      "type": "ngo",
+      "logo": "",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/bakon/001.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "afaq",
+      "name": {
+        "ar": "معاهد آفاق",
+        "en": "Afaq Institutes"
+      },
+      "type": "edu",
+      "logo": "media/partners/logos/afaq.webp",
+      "logoBg": "#F7F7F7",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/afaq/16.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/afaq/19.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "amjad",
+      "name": {
+        "ar": "معاهد أمجاد",
+        "en": "Amjad Institutes"
+      },
+      "type": "edu",
+      "logo": "media/partners/logos/amjad.png",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/amjad/collab.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "al-hikma",
+      "name": {
+        "ar": "ثانوية الحكمة",
+        "en": "Al-Hikma High School"
+      },
+      "type": "edu",
+      "logo": "media/partners/logos/al-hikma.webp",
+      "logoBg": "",
+      "logoFill": false,
+      "media": []
+    },
+    {
+      "id": "female",
+      "name": {
+        "ar": "Female",
+        "en": "Female"
+      },
+      "type": "edu",
+      "logo": "media/partners/logos/female.webp",
+      "logoBg": "#F7F7F7",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/female/4.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/female/9.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/female/11.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/female/13.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/female/19.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "nahda",
+      "name": {
+        "ar": "نادي النهضة",
+        "en": "Al-Nahda Club"
+      },
+      "type": "community",
+      "logo": "media/partners/logos/nahda.png",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/nahda/56.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/nahda/57.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/nahda/58.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/nahda/59.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "qimmah",
+      "name": {
+        "ar": "نادي القمة الرياضي",
+        "en": "Qimmah Sports Club"
+      },
+      "type": "community",
+      "logo": "",
+      "logoBg": "",
+      "logoFill": false,
+      "media": [
+        {
+          "src": "media/partners/qimmah/64.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/qimmah/65.webp",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "id": "kawales",
+      "name": {
+        "ar": "كواليس نيوز",
+        "en": "Kawales News"
+      },
+      "type": "community",
+      "logo": "media/partners/logos/kawales.jpg",
+      "logoBg": "#000",
+      "logoFill": true,
+      "media": [
+        {
+          "src": "media/partners/kawales/15.webp",
+          "type": "image"
+        },
+        {
+          "src": "media/partners/kawales/17.webp",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}
